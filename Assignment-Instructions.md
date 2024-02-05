@@ -4,7 +4,7 @@ The purpose of this assignment is to get you comfortable with reading already wr
 
 ### Getting Started
 
- - [ ] Fork this GitHub repository to make a copy of it to your GitHub account.  You can do this by clicking the "Fork" button in the top right.
+ - [ ] Fork [this GitHub repository](https://github.com/Code-the-Dream-School/intro-to-programming-debugging) to make a copy of it to your GitHub account.  You can do this by clicking the "Fork" button in the top right.
    - [ ] This opens a new page where you can retitle your copy of this repository.
  - [ ] Once you've completed forking the repository, be sure you're looking at your copy (you should see your GitHub username in the top left, not Code-the-Dream-School). 
    - [ ] Click the green "Code" button, select HTTPS, and copy the URL for your repository by clicking the clipboard icon.  
